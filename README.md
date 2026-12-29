@@ -3,9 +3,9 @@
 Practical, reusable prompt patterns I use when building LLM applications — from my work on CampusAI, SuccessAI, and verified prompt-engineering practice (insiderOne Expert level, 93/100).
 
 ## What's inside
-- `templates/` — copy-paste prompt templates (task, context, constraints, audience, output format)
-- `evaluation/` — simple checklists for scoring LLM outputs: correctness, grounding, format, safety
-- `examples/` — before/after prompt repairs
+- `structured-output-template.md` — schema-first prompts for parseable JSON output
+- `few-shot-classification-template.md` — closed-label classification with anchored examples and a fallback rule
+- `evaluation-checklist.md` — simple checklist for scoring LLM outputs: correctness, grounding, format, safety
 
 ## Core pattern
 Every production prompt I write answers five questions:
