@@ -6,6 +6,7 @@ Practical, reusable prompt patterns I use when building LLM applications — fro
 - `structured-output-template.md` — schema-first prompts for parseable JSON output
 - `few-shot-classification-template.md` — closed-label classification with anchored examples and a fallback rule
 - `evaluation-checklist.md` — simple checklist for scoring LLM outputs: correctness, grounding, format, safety
+- `rag-grounded-qa-template.md` — answer-only-from-sources Q&A with per-claim citations and an exact fallback when retrieval misses
 
 ## Core pattern
 Every production prompt I write answers five questions:
